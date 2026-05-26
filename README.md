@@ -279,3 +279,4 @@ Frontend runs at: **`http://localhost:5173`**
 - The system works fully **without the AI models** — static analysis, ML prediction, and rule-based suggestions all run offline with no internet required.
 # AI-Powered-Code-Review-and-Bug-Prediction-System
 # AI-Powered-Code-Review-and-Bug-Prediction-System
+# AI-Powered-Code-Review-and-Bug-Prediction-System
